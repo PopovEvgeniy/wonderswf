@@ -3,7 +3,7 @@
                  The complex tool for Adobe Flash movies
                 This software was made by Popov Evgeniy Alekseyevich
 
-                               Version 1.3.1.1
+                               Version 1.3.3
 
 The program description.
 
@@ -25,21 +25,26 @@ You need a Flash Player projector to compile the movie. You can take it here: ht
 Exit codes.
 
 0: The operation was successfully completed.
-1: Can't open the input file.
-2: Can't create the output file.
-3: Can't read data!
-4: Can't write data!
-5: Can't jump to the target offset.
-6: Can't get the file size!
-7: Can't allocate memory.
-8: The executable file was corrupted.
-9: The Flash movie was corrupted.
-10: The standalone movie was corrupted.
-11: The command-line arguments are invalid!
+1: The input file name is empty.
+2: The output file name is empty.
+3: Can't open the input file.
+4: Can't create the output file.
+5: Can't close the output file correctly.
+6: Can't read data!
+7: Can't write data!
+8: Can't jump to the target offset.
+9: Can't get the file size!
+10: Can't rewind the file!
+11: The file is too big.
+12: Can't allocate memory.
+13: The executable file was corrupted.
+14: The Flash movie was corrupted.
+15: The standalone movie was corrupted.
+16: The command-line arguments are invalid!
 
 License.
 
-This program is distributed under the GNU GENERAL PUBLIC LICENSE.
+This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms.
 
 The source code.
 
@@ -66,3 +71,4 @@ Version history.
 1.2.9-1.3: The file processing has been improved.
 1.3.1: The small changes.
 1.3.1.1: The documentation has been updated.
+1.3.2-1.3.3: The file processing has been improved.
