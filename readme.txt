@@ -3,7 +3,7 @@
                  The complex tool for Adobe Flash movies
                 This software was made by Popov Evgeniy Alekseyevich
 
-                               Version 1.3.5
+                               Version 1.3.6
 
 The program description.
 
@@ -73,4 +73,4 @@ Version history.
 1.3.1: The small changes.
 1.3.1.1: The documentation has been updated.
 1.3.2-1.3.3: The file processing has been improved.
-1.3.4-1.3.5: A small bug has been fixed.
+1.3.4-1.3.6: A small bug has been fixed.

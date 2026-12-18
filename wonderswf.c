@@ -60,7 +60,7 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("Wonder swf 1.3.5");
+ puts("Wonder swf 1.3.6");
  puts("The complex tool for Adobe Flash movies");
  puts("This software was made by Popov Evgeniy Alekseyevich, 2026 year");
  puts("This software is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
@@ -410,7 +410,7 @@ void decompile(const char *target,const char *flash)
  check_output_file(total);
  go_offset(input,total-SERVICE_LENGTH);
  movie=check_movie_signature(input);
- if (movie>(total-SERVICE_LENGTH))
+ if (movie>=(total-SERVICE_LENGTH))
  {
   show_error("The standalone movie was corrupted");
   exit(INVALID_STANDALONE_ERROR);
