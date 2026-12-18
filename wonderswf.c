@@ -13,6 +13,7 @@ void read_data(void *data,const size_t length,FILE *input);
 void write_data(const void *data,const size_t length,FILE *output);
 void go_offset(FILE *target,const unsigned long int offset);
 unsigned long int get_file_size(FILE *target);
+void check_output_file(const unsigned long int length);
 char *get_memory(const size_t length);
 void check_executable(FILE *input);
 void check_flash_signature(FILE *input);
@@ -59,7 +60,7 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("Wonder swf 1.3.3");
+ puts("Wonder swf 1.3.5");
  puts("The complex tool for Adobe Flash movies");
  puts("This software was made by Popov Evgeniy Alekseyevich, 2026 year");
  puts("This software is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
@@ -182,10 +183,20 @@ unsigned long int get_file_size(FILE *target)
  }
  if (length>INT_MAX)
  {
-  show_error("The file is too big");
+  show_error("The file is too big!");
   exit(BIG_FILE_ERROR);
  }
  return length;
+}
+
+void check_output_file(const unsigned long int length)
+{
+ if (length<SERVICE_LENGTH)
+ {
+  show_error("The output file is too small!");
+  exit(SMALL_FILE_ERROR);
+ }
+
 }
 
 char *get_memory(const size_t length)
@@ -396,8 +407,14 @@ void decompile(const char *target,const char *flash)
  input=open_input_file(target);
  check_executable(input);
  total=get_file_size(input);
+ check_output_file(total);
  go_offset(input,total-SERVICE_LENGTH);
  movie=check_movie_signature(input);
+ if (movie>(total-SERVICE_LENGTH))
+ {
+  show_error("The standalone movie was corrupted");
+  exit(INVALID_STANDALONE_ERROR);
+ }
  go_offset(input,total-movie-SERVICE_LENGTH);
  output=create_output_file(flash);
  fast_data_dump(input,output,(size_t)movie);

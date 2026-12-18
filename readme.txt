@@ -3,7 +3,7 @@
                  The complex tool for Adobe Flash movies
                 This software was made by Popov Evgeniy Alekseyevich
 
-                               Version 1.3.3
+                               Version 1.3.5
 
 The program description.
 
@@ -35,12 +35,13 @@ Exit codes.
 8: Can't jump to the target offset.
 9: Can't get the file size!
 10: Can't rewind the file!
-11: The file is too big.
-12: Can't allocate memory.
-13: The executable file was corrupted.
-14: The Flash movie was corrupted.
-15: The standalone movie was corrupted.
-16: The command-line arguments are invalid!
+11: The file is too big!
+12: The output file is too small!
+13: Can't allocate memory.
+14: The executable file was corrupted.
+15: The Flash movie was corrupted.
+16: The standalone movie was corrupted.
+17: The command-line arguments are invalid!
 
 License.
 
@@ -66,9 +67,10 @@ Version history.
 1.2.3: The small changes.
 1.2.4: The file processing has been improved.
 1.2.5: The small changes.
-1.2.6: The small bug has been fixed.
+1.2.6: A small bug has been fixed.
 1.2.7-1.2.8: The small changes.
 1.2.9-1.3: The file processing has been improved.
 1.3.1: The small changes.
 1.3.1.1: The documentation has been updated.
 1.3.2-1.3.3: The file processing has been improved.
+1.3.4-1.3.5: A small bug has been fixed.
