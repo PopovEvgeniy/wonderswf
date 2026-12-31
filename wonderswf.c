@@ -60,7 +60,7 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("Wonder swf 1.3.6");
+ puts("Wonder swf 1.3.7");
  puts("The complex tool for Adobe Flash movies");
  puts("This software was made by Popov Evgeniy Alekseyevich, 2026 year");
  puts("This software is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
@@ -300,7 +300,7 @@ size_t get_name_without_extension_length(const char *source)
  for (index=length;index>0;--index)
  {
   position=index-1;
-  if (source[position]==DIRECTORY_SEPARATOR)
+  if ((source[position]==DIRECTORY_SEPARATOR)||(source[position]==UNIX_DIRECTORY_SEPARATOR))
   {
    break;
   }
@@ -310,8 +310,12 @@ size_t get_name_without_extension_length(const char *source)
    {
     if ((source[position-1]!=DIRECTORY_SEPARATOR) && (source[position-1]!='.'))
     {
-     length=position;
-     break;
+     if (source[position-1]!=UNIX_DIRECTORY_SEPARATOR)
+     {
+      length=position;
+      break;
+     }
+
     }
 
    }

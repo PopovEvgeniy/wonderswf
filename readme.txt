@@ -3,7 +3,11 @@
                  The complex tool for Adobe Flash movies
                 This software was made by Popov Evgeniy Alekseyevich
 
-                               Version 1.3.6
+                               Version 1.3.7
+
+System requirements.
+
+Windows 2000 or higher.
 
 The program description.
 
@@ -74,3 +78,4 @@ Version history.
 1.3.1.1: The documentation has been updated.
 1.3.2-1.3.3: The file processing has been improved.
 1.3.4-1.3.6: A small bug has been fixed.
+1.3.7: The path processing has been improved.
